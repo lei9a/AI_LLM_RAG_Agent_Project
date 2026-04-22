@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+logs/
+rag/chroma_db/
+agent/tools/chroma_db/
+md5.txt
+.env
