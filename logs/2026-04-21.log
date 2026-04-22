@@ -1,0 +1,50 @@
+2026-04-21 14:24:59 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-21 14:24:59 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-21 14:24:59 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-21 14:24:59 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001C8BC9DC3E0>
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-21 14:24:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-21 14:24:59 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001C8BBC91AD0> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-21 14:25:00 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001C8BC9DC500>
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 21 Apr 2026 06:25:10 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb717767527099886638e86795581a15e64961fd5105644efd386f64d;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260421142510e031890002e94c21'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-21 14:25:00 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-21 14:25:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-21 14:25:00 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-21 14:25:01 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=60 socket_options=None
+2026-04-21 14:25:01 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001C8BC9DCFE0>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-21 14:25:01 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001C8BC9E81D0> server_hostname='open.bigmodel.cn' timeout=60
+2026-04-21 14:25:01 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001C8BC9DCA10>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-21 14:25:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-21 14:25:20 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 21 Apr 2026 06:25:30 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb317767527115962437eab4c5c53f4d4f79fe072470e052af48a5b1f;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604211425116a0dda59b302407a'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-21 14:25:20 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-04-21 14:25:20 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-21 14:25:20 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-21 14:25:20 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-21 14:25:20 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-21 15:05:08 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-21 15:05:08 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-21 15:06:00 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-21 15:06:00 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-21 15:06:00 - root - WARNING - [agent_tools.py:76] - [fetch_external_data]用户1044401在2025-01月份没有数据

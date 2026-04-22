@@ -1,0 +1,769 @@
+2026-04-20 17:07:46 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:07:46 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:08:37 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:08:37 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:08:37 - root - ERROR - [file_handle.py:43] - [listdir_with_allowed_type]该路径不是文件夹:data
+2026-04-20 17:08:37 - root - ERROR - [file_handle.py:12] - [md5计算]文件不存在:txt
+2026-04-20 17:08:37 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:txt,不支持的文件类型
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 60, in get_file_documents
+    raise Exception("不支持的文件类型")
+Exception: 不支持的文件类型
+2026-04-20 17:08:37 - root - ERROR - [file_handle.py:12] - [md5计算]文件不存在:pdf
+2026-04-20 17:08:37 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:pdf,不支持的文件类型
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 60, in get_file_documents
+    raise Exception("不支持的文件类型")
+Exception: 不支持的文件类型
+2026-04-20 17:08:37 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:08:37 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001B78D436C60>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:08:37 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001B78C888050> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:08:37 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001B78CE576E0>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:08:37 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:08:38 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:08:47 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb417766761268865650effa18dc5e01fdc3d718cf03d54afc781f41e;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420170847e8d7c39d942847a5'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:08:38 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:08:38 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:08:38 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:08:38 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:08:38 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:08:38 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:10:42 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:10:42 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:10:42 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf,`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 56, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 52, in pdf_loader
+    return PyPDFLoader(file_path,password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-20 17:10:43 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:10:43 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:10:43 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+2026-04-20 17:10:43 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:10:43 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:10:43 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:10:43 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018A099CAB10>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:10:43 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000018A08DA8050> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:10:43 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000018A094E7140>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:10:53 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb217766762528204640e522bc4716365839b9eb3dc13d9491dfb1b4e;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026042017105260b1395a2e924b85'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:10:43 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:10:43 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:10:43 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:12:03 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:12:03 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:12:04 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:12:04 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001EA1C0D7230>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:12:04 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001EA1B160050> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:12:04 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001EA1C0D75C0>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:12:14 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1faf17766763336741754e1a9931379cc23ca6050e1bd3797fbc6dc51f;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171213650c3125ae3c4894'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:12:04 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:12:04 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:12:05 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:12:05 - root - INFO - [vector_store.py:82] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:12:05 - root - INFO - [vector_store.py:85] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:12:05 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:12:05 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:12:05 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+2026-04-20 17:12:05 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:12:05 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt,Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 72, in load_document
+    documents:list[Document]=get_file_documents(path)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 58, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\utils\file_handle.py", line 55, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:12:15 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171214ffe0566dd9184c16'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:12:05 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:12:05 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:12:05 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:13:55 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:13:55 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:13:55 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:13:55 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:13:55 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002855EB8A210>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:13:55 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002855E500050> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:13:55 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002855F0B3830>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:13:55 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:56 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:14:05 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1faa17766764453358845eb0a196b3aba0aabea1cc43080dcd8d3a7b03;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171405f30dc232bacd40f2'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:13:56 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:13:56 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:13:57 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:13:57 - root - INFO - [vector_store.py:82] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:13:57 - root - INFO - [vector_store.py:85] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:13:57 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:14:07 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171407f7c0c749db8e4a3b'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:13:58 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:13:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:13:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:13:58 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:13:58 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:13:58 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:13:59 - root - INFO - [vector_store.py:82] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:13:59 - root - INFO - [vector_store.py:85] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Mon, 20 Apr 2026 09:14:08 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171408b0cc7f89cbce4434'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-04-20 17:13:59 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 400 Bad Request"
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:13:59 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "400 Bad Request"
+2026-04-20 17:13:59 - zhipuai.core._http_client - DEBUG - [_http_client.py:563] - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 561, in _request
+    response.raise_for_status()
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://open.bigmodel.cn/api/paas/v4/embeddings'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-04-20 17:13:59 - zhipuai.core._http_client - DEBUG - [_http_client.py:471] - Not retrying
+2026-04-20 17:13:59 - zhipuai.core._http_client - DEBUG - [_http_client.py:581] - Re-raising status error
+2026-04-20 17:13:59 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt,Error code: 400, with error text {"error":{"code":"1214","message":"input数组最大不得超过64条"}}
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 81, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\vectorstores\chroma.py", line 277, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\embeddings\zhipuai.py", line 126, in embed_documents
+    resp = self.client.embeddings.create(model=self.model, input=texts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\api_resource\embeddings.py", line 38, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 809, in post
+    return cast(ResponseT, self.request(cast_type, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 495, in request
+    return self._request(
+           ^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 582, in _request
+    raise self._make_status_error(err.response) from None
+zhipuai.core._errors.APIRequestFailedError: Error code: 400, with error text {"error":{"code":"1214","message":"input数组最大不得超过64条"}}
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:14:09 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026042017140867bb3cd08ecf416e'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:13:59 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:13:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:14:00 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:14:00 - root - INFO - [vector_store.py:82] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:14:00 - root - INFO - [vector_store.py:85] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:14:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:14:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:14:10 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171410bf7634095d7b4716'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:14:01 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:14:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:14:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:14:01 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:14:01 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:14:01 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:14:02 - root - INFO - [vector_store.py:82] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:14:02 - root - INFO - [vector_store.py:85] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:14:11 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201714114652f26f61464a52'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:14:02 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:14:02 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:14:02 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:16:46 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:16:46 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:16:46 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:16:46 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:16:46 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:16:46 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:16:46 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023F7F8F3920>
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:16:46 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:16:46 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000023F7ED30050> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:16:47 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000023F7F8F3410>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Mon, 20 Apr 2026 09:16:56 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fbb17766766164446638e7daf29b69a0cf0cd5de5846cd464aa453b03;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171656776509a246e24f14'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains')])
+2026-04-20 17:16:47 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 400 Bad Request"
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:16:47 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "400 Bad Request"
+2026-04-20 17:16:47 - zhipuai.core._http_client - DEBUG - [_http_client.py:563] - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 561, in _request
+    response.raise_for_status()
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '400 Bad Request' for url 'https://open.bigmodel.cn/api/paas/v4/embeddings'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-04-20 17:16:47 - zhipuai.core._http_client - DEBUG - [_http_client.py:471] - Not retrying
+2026-04-20 17:16:47 - zhipuai.core._http_client - DEBUG - [_http_client.py:581] - Re-raising status error
+2026-04-20 17:16:47 - root - ERROR - [vector_store.py:88] - [load_document]文件处理失败:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt,Error code: 400, with error text {"error":{"code":"1214","message":"input数组最大不得超过64条"}}
+Traceback (most recent call last):
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\rag\vector_store.py", line 81, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\vectorstores\chroma.py", line 277, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\langchain_community\embeddings\zhipuai.py", line 126, in embed_documents
+    resp = self.client.embeddings.create(model=self.model, input=texts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\api_resource\embeddings.py", line 38, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 809, in post
+    return cast(ResponseT, self.request(cast_type, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 495, in request
+    return self._request(
+           ^^^^^^^^^^^^^^
+  File "D:\cod\AI大模型RAG与智能体_Agent项目\.venv\Lib\site-packages\zhipuai\core\_http_client.py", line 582, in _request
+    raise self._make_status_error(err.response) from None
+zhipuai.core._errors.APIRequestFailedError: Error code: 400, with error text {"error":{"code":"1214","message":"input数组最大不得超过64条"}}
+2026-04-20 17:16:47 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:16:47 - root - INFO - [vector_store.py:69] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:16:47 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:16:48 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:16:57 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201716568145f1234f7c4aca'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:16:48 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:16:48 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:16:48 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:16:48 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:16:48 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:16:48 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:18:58 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:18:58 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:18:58 - root - INFO - [vector_store.py:89] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:18:58 - root - INFO - [vector_store.py:89] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:18:58 - root - INFO - [vector_store.py:89] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:18:58 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:18:58 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DC17740170>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:18:58 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x000001DC16B580D0> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:18:58 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001DC17740440>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:18:58 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:18:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:19:08 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb717766767481088076e86d69f8853b11588c31792d15e148ec07ce0;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171908184f5caf65224062'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:18:59 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:18:59 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:19:00 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:19:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:19:00 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:19:00 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:19:01 - root - INFO - [vector_store.py:75] - [batch_add_documents]批次添加成功: 1-50/100
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:19:10 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171910d735e4e1ec984eaf'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:19:01 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:19:01 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:19:02 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:19:02 - root - INFO - [vector_store.py:75] - [batch_add_documents]批次添加成功: 51-100/100
+2026-04-20 17:19:02 - root - INFO - [vector_store.py:104] - [load_document]文件分片成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt，共100个分片
+2026-04-20 17:19:02 - root - INFO - [vector_store.py:107] - [load_document]文件添加成功:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+2026-04-20 17:19:02 - root - INFO - [vector_store.py:89] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:19:02 - root - INFO - [vector_store.py:89] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:19:02 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:19:03 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:19:12 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'20260420171912ced69007550745a7'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:19:03 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:19:03 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:19:03 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:19:03 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:19:03 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:19:03 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 17:20:29 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 17:20:29 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问.pdf
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫地机器人100问2.txt
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\扫拖一体机器人100问.txt
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\故障排除.txt
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\维护保养.txt
+2026-04-20 17:20:29 - root - INFO - [vector_store.py:88] - [load_document]文件已存在知识库，跳过:D:\cod\AI大模型RAG与智能体_Agent项目\data\选购指南.txt
+2026-04-20 17:20:29 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 17:20:29 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021F6937FE30>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 17:20:29 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000021F6932F850> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 17:20:29 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021F691C41A0>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 17:20:29 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 17:20:30 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 09:20:39 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=784e2cb917766768390991437e4ffa6ccce50baba6672ecd5889fdc85ce82a;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201720399f587a9d668042e9'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 17:20:30 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 17:20:30 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 17:20:30 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 17:20:30 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 17:20:30 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 17:20:30 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 18:22:01 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 18:22:01 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 18:22:01 - root - ERROR - [prompt_loader.py:26] - [load_rag_prompt]解析文件出错:D:\cod\AI大模型RAG与智能体_Agent项目\prompts/rag_summarize_prompt.txt
+2026-04-20 18:24:57 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 18:24:57 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 18:26:53 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 18:26:53 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 18:26:53 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 18:26:53 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000014A4F65BF50>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 18:26:53 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000014A4E951AD0> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 18:26:53 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000014A4EC3AF30>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 10:27:03 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=784e2ca317766808230476074ed3b3ffcd8f719fa59b3670aff9c2cd08c9b1;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'2026042018270373e2630ed8074678'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 18:26:53 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 18:26:53 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 18:26:53 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 18:26:54 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=60 socket_options=None
+2026-04-20 18:26:54 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000014A4F6A0650>
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:26:54 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 18:26:54 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000014A4F663DD0> server_hostname='open.bigmodel.cn' timeout=60
+2026-04-20 18:26:55 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000014A4F65BA40>
+2026-04-20 18:26:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 18:26:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:26:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 18:26:55 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:26:55 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 18:27:07 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 10:27:16 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=784e2c8217766808245161027e8a70032b817690187e6854cfb4d7e4f1055e;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201827048843df9d6e884284'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 18:27:07 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 18:27:07 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 18:27:07 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 18:27:07 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 18:27:07 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 18:34:24 - chromadb.config - DEBUG - [config.py:355] - Starting component System
+2026-04-20 18:34:24 - chromadb.config - DEBUG - [config.py:355] - Starting component Posthog
+2026-04-20 18:34:24 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=8.0 socket_options=None
+2026-04-20 18:34:24 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000272C2D1C080>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 18:34:24 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000272C1FD1AD0> server_hostname='open.bigmodel.cn' timeout=8.0
+2026-04-20 18:34:24 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000272C2767020>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 10:34:33 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=2f6a1fb117766812736365991ec67c7f783624ac3b49d2454753271c2f6d83;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201834335c0543392740488d'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 18:34:24 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "HTTP/1.1 200 OK"
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 18:34:24 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
+2026-04-20 18:34:24 - zhipuai.core._http_client - DEBUG - [_http_client.py:556] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/embeddings "200 OK"
+2026-04-20 18:34:25 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.started host='127.0.0.1' port=7897 local_address=None timeout=60 socket_options=None
+2026-04-20 18:34:25 - httpcore.connection - DEBUG - [_trace.py:47] - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000272C2D1CDD0>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'CONNECT']>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-04-20 18:34:25 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000272C2D281D0> server_hostname='open.bigmodel.cn' timeout=60
+2026-04-20 18:34:25 - httpcore.proxy - DEBUG - [_trace.py:47] - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000272C2D1D220>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.started request=<Request [b'POST']>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_headers.complete
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.started request=<Request [b'POST']>
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - send_request_body.complete
+2026-04-20 18:34:25 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.started request=<Request [b'POST']>
+2026-04-20 18:34:46 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Mon, 20 Apr 2026 10:34:55 GMT'), (b'Content-Type', b'application/json; charset=UTF-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Set-Cookie', b'acw_tc=784e2c8217766812751541249e8a80e092200e0dc63c70431f6613d62c02cc;path=/;HttpOnly;Max-Age=1800'), (b'Vary', b'Accept-Encoding'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'X-LOG-ID', b'202604201834353fc2ffd5ff144914'), (b'Vary', b'Origin'), (b'Vary', b'Access-Control-Request-Method'), (b'Vary', b'Access-Control-Request-Headers'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains'), (b'Content-Encoding', b'gzip')])
+2026-04-20 18:34:46 - httpx - INFO - [_client.py:1025] - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 18:34:46 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.started request=<Request [b'POST']>
+2026-04-20 18:34:46 - httpcore.http11 - DEBUG - [_trace.py:47] - receive_response_body.complete
+2026-04-20 18:34:46 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.started
+2026-04-20 18:34:46 - httpcore.http11 - DEBUG - [_trace.py:47] - response_closed.complete
